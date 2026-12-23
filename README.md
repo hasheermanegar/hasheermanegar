@@ -10,8 +10,15 @@
 
 <p align="center"><a href="https://github.com/hasheermanegar"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-GitHub.svg"><source media="(prefers-color-scheme: light)" srcset="./light-GitHub.svg"><img width="32%" src="./light-GitHub.svg" alt="GitHub"></picture></a></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/mohammadhasheer-manegar/"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-LinkedIn.svg"><source media="(prefers-color-scheme: light)" srcset="./light-LinkedIn.svg"><img width="32%" src="./light-LinkedIn.svg" alt="LinkedIn"></picture></a></p>
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammad-hasheer-manegar-a9b080271/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./dark-LinkedIn.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./light-LinkedIn.svg">
+      <img width="32%" src="./light-LinkedIn.svg" alt="LinkedIn">
+    </picture>
+  </a>
+</p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./dark-push.svg"><source media="(prefers-color-scheme: light)" srcset="./light-push.svg"><img width="100%" src="./light-push.svg" alt="Git push animation"></picture>
 
 <details>
