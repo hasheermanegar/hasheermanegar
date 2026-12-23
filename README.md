@@ -1,16 +1,44 @@
-## Hi there 👋
+<picture><source media="(prefers-color-scheme: dark)" srcset="./dark-profile.svg"><source media="(prefers-color-scheme: light)" srcset="./light-profile.svg"><img width="100%" src="./light-profile.svg" alt="Mohammad Hasheer Manegar · AI, machine learning and embedded systems · REVA University · EtherWing Aerospace · IEEE AESS"></picture>
 
-<!--
-**hasheermanegar/hasheermanegar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://github.com/hasheermanegar/hasheermanegar"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-repo0.svg"><source media="(prefers-color-scheme: light)" srcset="./light-repo0.svg"><img width="49%" src="./light-repo0.svg" alt="hasheermanegar"></picture></a> <a href="https://github.com/hasheermanegar/certifier01"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-repo1.svg"><source media="(prefers-color-scheme: light)" srcset="./light-repo1.svg"><img width="49%" src="./light-repo1.svg" alt="certifier01"></picture></a>
 
-Here are some ideas to get you started:
+<a href="https://github.com/hasheermanegar/certifier"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-repo2.svg"><source media="(prefers-color-scheme: light)" srcset="./light-repo2.svg"><img width="49%" src="./light-repo2.svg" alt="certifier"></picture></a> <a href="https://github.com/hasheermanegar/js_practice"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-repo3.svg"><source media="(prefers-color-scheme: light)" srcset="./light-repo3.svg"><img width="49%" src="./light-repo3.svg" alt="js_practice"></picture></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><a href="https://github.com/hasheermanegar"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-GitHub.svg"><source media="(prefers-color-scheme: light)" srcset="./light-GitHub.svg"><img width="32%" src="./light-GitHub.svg" alt="GitHub"></picture></a></p>
+
+<p align="center"><a href="https://www.linkedin.com/in/mohammadhasheer-manegar/"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-LinkedIn.svg"><source media="(prefers-color-scheme: light)" srcset="./light-LinkedIn.svg"><img width="32%" src="./light-LinkedIn.svg" alt="LinkedIn"></picture></a></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./dark-push.svg"><source media="(prefers-color-scheme: light)" srcset="./light-push.svg"><img width="100%" src="./light-push.svg" alt="Git push animation"></picture>
+
+<details>
+<summary>Experience and education</summary>
+
+- **EtherWing Aerospace** · Research Intern · Feb 2024 – present  
+  I work with aerospace engineers on interface design, analysis and implementation for a 1U student satellite.
+- **IEEE AESS REVA Student Branch Chapter** · Chair · Mar 2025 – present  
+  I lead technical events and organised Innovators Conclave 2026 with 19 speakers.
+- **Space Informatics Research Club** · Vice President · Oct 2024 – present
+- **REVA University** · B.Tech in Electronics and Communication Engineering · 2023–2027  
+  CGPA of 8.49/10 through the third year.
+
+</details>
+
+<details>
+<summary>Project notes</summary>
+
+- **NeuroOps** monitors logs, metrics and traces. I used LogBERT and LSTM to improve anomaly detection accuracy by about 25% and automated remediation through Docker and Kubernetes.
+- **DroneDetectorNet** combines CNN and MLP branches to classify UAV activity. I built a HackRF One pipeline, exported the model to ONNX and created a Streamlit dashboard.
+- **ECG and PPG monitoring** uses Q14 fixed-point IIR filtering on an RV32IM design for the Basys 3. I tested it in Ripes with synthetic cases and real PhysioNet BIDMC data.
+- **NexaTag** connects an ESP32 and MFRC522 reader to a Flask serial bridge. The dashboard receives live RFID access events through server-sent events.
+
+</details>
+
+<details>
+<summary>Certifications</summary>
+
+- No-Code Agentic AI Using n8n · Wizori · 2026
+- Advanced Embedded C · Microchip University · 2025
+- PCB Design Using Industry-Standard Tools · Enthu-Edtech · 2025
+- ISRO START, Space Science &amp; Technology · 2023
+
+</details>
