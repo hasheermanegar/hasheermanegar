@@ -1,14 +1,14 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./spider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./spider-light.svg">
-  <img width="100%" src="./spider-light.svg" alt="Mohammad Hasheer Manegar · AI, ML and embedded systems · About, stack, GitHub stats and streak">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile-light.svg">
+  <img width="100%" src="./profile-light.svg" alt="Mohammad Hasheer Manegar · AI, ML and embedded systems · About, 16 skills including JavaScript and GitHub, stats and streak">
 </picture>
 
 <a href="https://github.com/hasheermanegar/hasheermanegar"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-repo0.svg"><source media="(prefers-color-scheme: light)" srcset="./light-repo0.svg"><img width="49%" src="./light-repo0.svg" alt="hasheermanegar"></picture></a> <a href="https://github.com/hasheermanegar/certifier01"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-repo1.svg"><source media="(prefers-color-scheme: light)" srcset="./light-repo1.svg"><img width="49%" src="./light-repo1.svg" alt="certifier01"></picture></a>
 
 <a href="https://github.com/hasheermanegar/certifier"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-repo2.svg"><source media="(prefers-color-scheme: light)" srcset="./light-repo2.svg"><img width="49%" src="./light-repo2.svg" alt="certifier"></picture></a> <a href="https://github.com/hasheermanegar/js_practice"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-repo3.svg"><source media="(prefers-color-scheme: light)" srcset="./light-repo3.svg"><img width="49%" src="./light-repo3.svg" alt="js_practice"></picture></a>
 
-<p align="center"><a href="https://www.linkedin.com/in/mohammad-hasheer-manegar-a9b080271/"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-LinkedIn.svg"><img width="32%" src="./light-LinkedIn.svg" alt="LinkedIn"></picture></a> <a href="mailto:hasheermanegar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-Email.svg"><img width="32%" src="./light-Email.svg" alt="Email"></picture></a> <a href="https://github.com/hasheermanegar"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-GitHub.svg"><img width="32%" src="./light-GitHub.svg" alt="GitHub"></picture></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/mohammad-hasheer-manegar-a9b080271/"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-contact-LinkedIn.svg"><img width="32%" src="./light-contact-LinkedIn.svg" alt="LinkedIn"></picture></a> <a href="mailto:hasheermanegar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-contact-Email.svg"><img width="32%" src="./light-contact-Email.svg" alt="Email"></picture></a> <a href="https://github.com/hasheermanegar"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-contact-GitHub.svg"><img width="32%" src="./light-contact-GitHub.svg" alt="GitHub"></picture></a></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./dark-push.svg"><source media="(prefers-color-scheme: light)" srcset="./light-push.svg"><img width="100%" src="./light-push.svg" alt="Git push animation"></picture>
 
