@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile-light.svg">
-  <img width="100%" src="./profile-light.svg" alt="Mohammad Hasheer Manegar · AI, ML and embedded systems · About, 16 skills including JavaScript and GitHub, stats and streak">
+  <img width="100%" src="./profile-light.svg" alt="Mohammad Hasheer Manegar · Artificial Intelligence &amp; Machine Learning · About, 16 skills including JavaScript and GitHub, stats and streak">
 </picture>
 
 <a href="https://github.com/hasheermanegar/hasheermanegar"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-repo0.svg"><source media="(prefers-color-scheme: light)" srcset="./light-repo0.svg"><img width="49%" src="./light-repo0.svg" alt="hasheermanegar"></picture></a> <a href="https://github.com/hasheermanegar/certifier01"><picture><source media="(prefers-color-scheme: dark)" srcset="./dark-repo1.svg"><source media="(prefers-color-scheme: light)" srcset="./light-repo1.svg"><img width="49%" src="./light-repo1.svg" alt="certifier01"></picture></a>
