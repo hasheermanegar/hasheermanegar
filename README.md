@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/crimson/profile-dark-22.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/crimson/profile-light-22.svg">
-  <img width="100%" src="./assets/crimson/profile-light-22.svg" alt="Mohammad Hasheer Manegar · Artificial Intelligence &amp; Machine Learning · About, 22 skills (Python, JavaScript, C++, MySQL, MongoDB, HTML5, CSS3 / PyTorch, NumPy, Pandas, OpenCV, Flask, React, FastAPI, Next.js / Git, Docker, Kubernetes, Streamlit, Matplotlib, Node.js, GitHub), stats and streak">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/crimson/profile-dark-clean.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/crimson/profile-light-clean.svg">
+  <img width="100%" src="./assets/crimson/profile-light-clean.svg" alt="Mohammad Hasheer Manegar · Artificial Intelligence &amp; Machine Learning · About, 22 skills (Python, JavaScript, C++, MySQL, MongoDB, HTML5, CSS3 / PyTorch, NumPy, Pandas, OpenCV, Flask, React, FastAPI, Next.js / Git, Docker, Kubernetes, Streamlit, Matplotlib, Node.js, GitHub), stats and streak">
 </picture>
 
 <a href="https://github.com/hasheermanegar/hasheermanegar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/crimson/dark-repo0-22.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/crimson/light-repo0-22.svg"><img width="49%" src="./assets/crimson/light-repo0-22.svg" alt="hasheermanegar"></picture></a> <a href="https://github.com/hasheermanegar/certifier01"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/crimson/dark-repo1-22.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/crimson/light-repo1-22.svg"><img width="49%" src="./assets/crimson/light-repo1-22.svg" alt="certifier01"></picture></a>
